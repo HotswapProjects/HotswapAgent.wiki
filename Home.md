@@ -3,6 +3,6 @@
 ### Setup in IDE
 [Intellij IDEA setup]()
 
-[Eclipse setup](https://github.com/HotswapProjects/HotswapAgent/wiki/Steps-to-setup-Hotswap-Agent-in-Eclipse)
+[Eclipse setup](https://github.com/HotswapProjects/HotswapAgent/wiki/Eclipse-setup)
 
 [Netbeans setup]()

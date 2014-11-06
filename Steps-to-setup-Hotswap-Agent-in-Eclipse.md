@@ -8,6 +8,8 @@ I followed the same steps which are mentioned on HotswapAgent quick start page -
 
 **Step-2:** In Eclipse - Tomcat Server - Runtime Environment - JRE must be mapped to the same JRE of JDK in which DECVM is patched in step-1
 
+![](https://raw.githubusercontent.com/skybber/HotwsapAgentWiki/master/img/EclipseSetup-01.png)
+
 **Step-3:** Tomcat - Add "-XXaltjvm=dcevm -javaagent:<PATH>\HotswapAgent.jar" in VM Arguments
 
 **Step-4:** Disable “Auto Reload” in Tomcat web modules

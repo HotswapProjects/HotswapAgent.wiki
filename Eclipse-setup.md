@@ -1,6 +1,6 @@
 **Step-1:** Install “jvm.dll” DCEVM patch in JDK
 
-Follow the same steps which are mentioned on HotswapAgent quick start page - Install section to patch Java Hotspot(r) file in JDK 1.7_xy and download HotswapAgent.jar file.
+Follow the same steps which are mentioned on [HotswapAgent quick start page - Install section](http://hotswapagent.org/quick-start) to patch Java Hotspot(r) file in JDK 1.7_xy and download HotswapAgent.jar file.
 
 **Step-2:** In Eclipse - Tomcat Server - Runtime Environment - JRE must be mapped to the same JRE of JDK in which DECVM is patched in step-1
 
